@@ -9,7 +9,7 @@ via ethernet and get "pseudo-cellular" network. For example you can gather video
 
 2. Only `wfb_rx` and `wfb_tx` binaries should be installed on the cluster nodes (except for the central master node) (for openwrt, wfb-ng and bash packages should be installed). Encryption keys and /etc/wifibroadcast.cfg **should not be installed** on them.
 
-3. The cluster can be initialized in two modes: automatic (ssh) and manual
+3. The cluster can be initialized in two modes: automatic (ssh) and manual:
 
  - For automatic mode, you only need to set the ssh key and user (usually root) under which ssh will work on cluster nodes without entering a password. If you use `ssh_agent`, then you do not need to add the key, but make sure that the agent runs under **root** since `wfb-server` needs to be launched under it (this is required to create an IP tunnel)
 
