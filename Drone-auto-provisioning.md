@@ -47,7 +47,7 @@ After this it will transfer `/etc/wifibroadcast.cfg`, `/etc/drone.key`, `/etc/bi
 
 ### Protocol description
 - Each command or response are always single line of text
-- Command has a format: `command_name \t [arg1 [arg2] ... ]`  where `\t` is tabulation
+- Command has a format: `command_name [\t arg1 [arg2] ... ]`  where `\t` is tabulation
 - Response has a format: `status \t [optional message]`. Predefined statuses OK and ERR
 
 #### Commands:
