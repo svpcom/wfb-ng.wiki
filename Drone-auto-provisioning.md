@@ -17,10 +17,11 @@ It will create (if doesn't exists) on the GS:
    - `/etc/bind.key`
    - `/etc/gs.key`
    - `/etc/drone.key`
+   - `/etc/bind.yaml` (for **drone** profile. It doesn't used by mainline wfb-ng but provides enough data for side implementations like OpenIPC)
 
 and create `/etc/bind.key` on the drone
 
-After this it will transfer /etc/wifibroadcast.cfg and /etc/drone.key from the GS to the drone and restart wifibroadcast services both on drone and GS.
+After this it will transfer `/etc/wifibroadcast.cfg`, `/etc/drone.key`, `/etc/bind.yaml` from the GS to the drone and restart wifibroadcast services both on drone and GS.
 
 
 ***
