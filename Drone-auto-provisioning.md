@@ -11,7 +11,7 @@ After this you just need to run:
   -  `sudo init_drone.sh` on the drone
   -  `sudo init_gs.sh` on the gs
 
-It will create (if doesn't exists) on the GS:
+It will create (**if doesn't exists**) on the GS:
 
    - `/etc/wifibroadcast.cfg`
    - `/etc/bind.key`
