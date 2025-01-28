@@ -6,6 +6,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Success stories](Success-stories)
 - [Gallery](Gallery)
+- [Drone auto provisioning](Drone-auto-provisioning)
 - Development
   - [Distributed operation on multiple hosts](Distributed-operation)
   - [Kernel Patches](Kernel-patches)
