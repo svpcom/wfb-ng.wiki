@@ -51,8 +51,13 @@ After this it will transfer `/etc/wifibroadcast.cfg`, `/etc/drone.key`, `/etc/bi
 - Response has a format: `status \t [optional message]`. Predefined statuses are `OK` and `ERR`
 
 #### Commands:
-- `VERSION`  Should return drone version
-- `BIND  message`  Where `message` is tar.gz archive base64 encoded 
+- `VERSION`  Should return drone firmware type and version (wfb-ng, openipc, etc)
+- `BIND  message`  Where `message` is tar.gz archive base64 encoded
+- `UNBIND` Should do drone unbinding (i.e. factory reset). At least drone should remove link keys. Other actions are implementation defined.
+
+#### Optional commands:
+- `INFO` Should return base64 encoded message. Message structure is implementation defined.
+- `FLASH message` Where `message` is firmware archive base64 encoded. Firmware update process is implementation defined.
 
 #### Bind archive contents:
 - `checksum.txt`  Contains sha1 checksum of all files inside of archive (use sha1sum command to generate)
