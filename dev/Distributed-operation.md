@@ -1,4 +1,4 @@
-# Distributed operation (PREVIEW)
+# Distributed operation
 
 WFB-NG supports distributed operation with multiple RX or (RX+TX) antennas on different hosts connected by IP network. You can use multiple hotspots connected
 via ethernet and get "pseudo-cellular" network. For example you can gather video stream from moving transmitter in the forest without any wifi roaming overhead.
