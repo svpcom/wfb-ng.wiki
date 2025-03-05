@@ -74,7 +74,9 @@ How to install WFB-NG with bidirectional mavlink telemetry and IP-tunnel
    This will force naming for your NIC. Refer to udev rule documentation to create proper rules.
    Don't forget to use proper name like `wlan0` or `wfb0` for your GS interface.
 
-2. Install python-twisted package. Build tgz, deb or rpm package (see README.md) according to your linux distro and install it.
+2. There are two setup options:
+   - Install [apt.wfb-ng.org](https://apt.wfb-ng.org) repo. Then install wfb-ng from it.
+   - Install python-twisted package. Build tgz, deb or rpm package (see README.md) according to your linux distro and install it.
 3. Generate encryption keys for ground station and drone: `wfb_keygen`. You need to put `gs.key` to `/etc/gs.key` on the ground station and `drone.key` to `/etc/drone.key` on the drone. Mention that this script will regenerate key and delete old one. If you run it twice on GS, then you can lose your drone connectivity.
 4. Add `net.core.bpf_jit_enable = 1` to /etc/sysctl.conf. Reload sysctl.
 5. Create `/etc/wifibroadcast.cfg` with following content:
