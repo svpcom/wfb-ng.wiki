@@ -29,3 +29,9 @@ Differences between ssh and manual modes:
 ## **IMPORTANT**
 - use only **IP addresses** (not FQDN names) for nodes! There is no separate check for this yet and this will lead to **undefined behavior** in the cluster logic!
 - In manual mode you need to regenerate init scripts for **each node**  in case of any changes in wifibroadcast.cfg on the master node, because internal allocation of UDP ports will be different ant this will lead to **undefined behavior** in the cluster logic!
+- **OpenWRT >= 24.10** doesn't create wifi interface when wifi card is **disabled** in `/etc/config/wireless` (this is **required** for wfb-ng operation). So you need to add `custom_init_script` entry into cluster node config corresponding to that openwrt host. It should be something like:
+```
+'192.168.1.123': { 'wlans': ['wlan0'],
+                            'wifi_txpower': None,
+                            'custom_init_script': 'iw phy phy0 interface add wlan0 type monitor flags otherbss || true'},
+```
