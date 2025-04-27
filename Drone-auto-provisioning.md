@@ -70,7 +70,11 @@ Bind archive must not be empty.
 
 ### Default `bind.key`
 ``` .sh
-echo "OoLVgEYyFofg9zdhfYPks8/L8fqWaF9Jk8aEnynFPsXNqhSpRCMbVKBFP4fCEOv5DGcbXmUHV5eSykAbFB70ew==" | base64 -d > /etc/bind.key
+echo "RvrSKeUVjoU/xXaYTWC+7AtlVdhvuQlhw5UvdlkM84L80RfATVid7J7y/dVnm48LCsmB1hRhPtgkxNe0kmB9Dg==" | base64 -d > /etc/bind.key
+```
+or
+```
+wfb_keygen bind && mv drone.key /etc/bind.key
 ```
 
 ### Bind tunnel parameters **for drone**:
