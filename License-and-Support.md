@@ -8,6 +8,14 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
-**TL;DR -- this is an Open Source project and provided as is without any warranty**
-1. If you are developer - the best help is submitting a pull request with bugfix or with a new feature. 
-2. If you are end user - you can submit bugreport, feature request or find developer who can fix a bug or add feature you need.
+WFB-ng offers two levels of support.
+   - Free support through the community (via [chat](https://t.me/wfb_ng)).
+   - Paid commercial support (from the team of developers).
+
+Please consider subscribing for paid commercial support if you intend to use our product for business. As a paid customer, you will get technical support and maintenance services directly from our skilled team. Your bug reports and feature requests will get prioritized attention and expedited solutions. It's a win-win strategy for both parties, that would contribute to the stability your business, and help core developers to work on the project full-time.
+
+Support **will NOT be provided** for:
+ - Military usage
+ - Any relation to Ukraine
+
+If you have any specific questions concerning our project, feel free to [contact us](mailto:wfb-ng@p2ptech.org).
