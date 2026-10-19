@@ -18,6 +18,6 @@ Please consider subscribing for paid commercial support if you intend to use our
 
 Support **will NOT be provided** for:
  - Military usage
- - Any relation to Ukraine
+ - Any affiliation to Ukraine
 
 If you have any specific questions concerning our project, feel free to [contact us](mailto:wfb-ng@p2ptech.org).
