@@ -1,3 +1,4 @@
+## License
 This program is free software: you can redistribute it and/or modify
 it under the terms of the **GNU General Public License** as published by
 the Free Software Foundation, either **version 3** of the License, or
@@ -8,6 +9,7 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
+## Support
 WFB-ng offers two levels of support.
    - Free support through the community (via [chat](https://t.me/wfb_ng)).
    - Paid commercial support (from the team of developers).
